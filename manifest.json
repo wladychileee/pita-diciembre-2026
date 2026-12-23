@@ -1,0 +1,9 @@
+{
+  "name": "¡Al Rescate, Pita! - Perrito Bombero",
+  "short_name": "Perrito Pita",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#64C8FF",
+  "theme_color": "#E53935",
+  "orientation": "any"
+}
